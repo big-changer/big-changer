@@ -259,6 +259,16 @@ All-in-one **NFT gaming platform** with marketplace and decentralized game integ
 </td>
 <td width="50%">
 
+#### 💰 [AQRU - DeFi Savings Platform](https://aave.com/)
+**DeFi platform** offering high-yield savings accounts for multiple cryptocurrencies with competitive interest rates.
+
+**Key Features:**
+- Multi-cryptocurrency savings with passive income generation
+- User-friendly interface for straightforward crypto savings
+- Secure DeFi protocol integration
+
+**Tech Stack:** Solidity, DeFi Protocols, Web3.js, React, Smart Contracts
+
 </td>
 </tr>
 </table>
